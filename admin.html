@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>ניהול האתר · אופטיקה סילבר</title>
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500&family=Heebo:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/admin.css?v=5">
+</head>
+<body>
+<div id="login" class="login" hidden>
+  <form class="login-box" id="loginForm">
+    <div class="mark" id="loginMark"></div>
+    <h1>ניהול האתר</h1>
+    <p class="muted">אופטיקה סילבר</p>
+    <input type="password" id="pw" placeholder="סיסמת ניהול" autocomplete="current-password" required>
+    <button class="btn primary">כניסה</button>
+    <div class="err" id="loginErr"></div>
+  </form>
+</div>
+
+<div id="app" class="app" hidden>
+  <aside class="side">
+    <div class="brand"><span id="sideMark"></span><div><b>אופטיקה סילבר</b><small>לוח ניהול</small></div></div>
+    <nav id="tabs"></nav>
+    <div class="side-foot">
+      <a class="btn ghost sm" href="./" target="_blank">צפייה באתר ↗</a>
+      <button class="btn ghost sm" id="logout">יציאה</button>
+    </div>
+  </aside>
+  <main>
+    <div class="topbar">
+      <h2 id="pageTitle"></h2>
+      <div class="save-area">
+        <span id="dirty" class="muted"></span>
+        <button class="btn primary" id="saveBtn">שמירת שינויים</button>
+      </div>
+    </div>
+    <div id="page"></div>
+  </main>
+</div>
+<div id="toast" class="toast"></div>
+
+<script src="assets/defaults.js?v=5"></script>
+<script src="assets/admin.js?v=5"></script>
+</body>
+</html>
