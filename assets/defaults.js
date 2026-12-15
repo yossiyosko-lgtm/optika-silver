@@ -1,5 +1,5 @@
 // ברירות מחדל לכל התוכן באתר. כל ערך כאן ניתן לדריסה מדף האדמין (נשמר בשרת).
-window.OPTIKA_API = "https://xrrvtqthsgpsciulbsxj.supabase.co/functions/v1/optika-api";
+window.OPTIKA_API = "https://ojqdmhbupvrnsmflthnj.supabase.co/functions/v1/optika-api";
 
 (function () {
   const U = (id, w = 1600) => `https://images.unsplash.com/${id}?auto=format&fit=crop&w=${w}&q=80`;
